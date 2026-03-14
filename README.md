@@ -12,4 +12,4 @@ Metaheuristic solver for Sudoku using Simulated Annealing with Metropolis criter
 ### Technologies
 Python • NumPy • Matplotlib
 
-**Result:** Finds valid Sudoku solutions in < 50,000 iterations starting from a random valid grid.
+**Result:** Finds valid Sudoku solutions in < 30,000 iterations starting from a random valid grid.
